@@ -16,7 +16,8 @@
     "dsh-v0.2.3-alpha.4": 1,
     "dsh-v0.3.0-alpha.1": 1,
     "dsh-v0.3.0-rc.1": 2,
-    "dsh-v0.3.0-rc.2": 1
+    "dsh-v0.3.0-rc.2": 1,
+    "dsh-v0.3.0-rc.3": 1
   },
   "latest": {
     "digest": "sha256:18f4ffb99df8b29959fbbaf32fde6f55538b4ea789646f0bece7cdb142682272",
@@ -75,9 +76,18 @@
     "dsh-v0.2.3-alpha.4": "da0d9842537f4ce472691d53ad9467eaa5a0b0a8",
     "dsh-v0.3.0-alpha.1": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90",
     "dsh-v0.3.0-rc.1": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87",
-    "dsh-v0.3.0-rc.2": "3c8592f5417a5cb74e52832ac656260f3a3b58ee"
+    "dsh-v0.3.0-rc.2": "3c8592f5417a5cb74e52832ac656260f3a3b58ee",
+    "dsh-v0.3.0-rc.3": "181d6850adc0aee018af2e4d66def7f42f23e3be"
   },
-  "pending": {},
+  "pending": {
+    "dsh-v0.3.0-rc.3": {
+      "packaging_sha": "198fa151fa523ce211b0f4e09adcb13f90b030d4",
+      "revision": 1,
+      "sha": "181d6850adc0aee018af2e4d66def7f42f23e3be",
+      "tag": "dsh-v0.3.0-rc.3",
+      "version": "0.3.0-rc.3"
+    }
+  },
   "published": {
     "dsh-v0.2.1-rc.3": {
       "4": {
@@ -283,7 +293,8 @@
     "dsh-v0.2.3-alpha.4": 1,
     "dsh-v0.3.0-alpha.1": 1,
     "dsh-v0.3.0-rc.1": 1,
-    "dsh-v0.3.0-rc.2": 1
+    "dsh-v0.3.0-rc.2": 1,
+    "dsh-v0.3.0-rc.3": 1
   },
   "schema": 1
 }
